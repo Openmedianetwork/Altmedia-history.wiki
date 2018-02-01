@@ -8,7 +8,7 @@ What I found was worrying and drove my fears that there was a large hole in the 
 
 From PO undercurrents "The % expenses - spell it out and ask how any business can survive if the core costs are not paid? Undercurrents took 10% of any fund that came through UC to pay for book keeping and other admin."
 
-[CHAT](https://github.com/Openmedianetwork/OMN/wiki/Chat-thread-on-the-split-with-R) and [Email](https://github.com/Openmedianetwork/OMN/wiki/Email-thread-of-the-split-with-R)
+[CHAT](https://github.com/Openmedianetwork/Altmedia-history/wiki/Chat-history-of-split-with-R) and [Email](https://github.com/Openmedianetwork/Altmedia-history/wiki/Email-thread-of-the-split-with-R)
 
 A outline of issues:
 
