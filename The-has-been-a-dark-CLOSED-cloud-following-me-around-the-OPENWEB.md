@@ -23,7 +23,9 @@ The reply: "This is great development, well done for inspiring a potential advan
 
 **Time for a bit of history from the same person/group.**
 
-* The same guy, the tech for the realmedia.press project from 4-5 years ago was a copy of what we were trying to build at the visionontv project more than 10 years before. We could not make the aggregation work and the project though very successful in many ways remind a shadow. http://visionon.tv Both projects have changed since. He did the same project, made the aggregation work, but as a closed/silo not a open network and it obversely failed from this closed/owned approach.
+He has been trailing my work in alt tech for a long time, he tried to get involved in visionontv but at a bad time (draft account) https://github.com/Openmedianetwork/Altmedia-history/wiki/History-of-the-visionontv-project
+
+* The same guy, the tech for the realmedia.press project from 4-5 years ago was a copy of what we were trying to build at the visionontv project more than 10 years before. We could not make the aggregation work and the project though very successful in many ways remind a shadow. [visionontv](http://visionon.tv) Both projects have changed since. He did the same project, made the aggregation work, but as a closed/silo not a open network and it obversely failed from this closed/owned approach.
 
 * We started to do a app for the #OMN (this page runs as a native web app on android) talked to him about it. A bit latter he did a centralized closed/silo version http://realmedia.press/app/ with no linking back or acknowledgement. Which is now pointless and little used.
 
