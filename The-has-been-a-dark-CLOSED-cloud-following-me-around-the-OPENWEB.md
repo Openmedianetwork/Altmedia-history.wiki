@@ -29,7 +29,7 @@ He has been trailing my work in alt tech for a long time, he tried to get involv
 
 * We started to do a app for the #OMN (this page runs as a native web app on android) talked to him about it. A bit latter he did a centralized closed/silo version http://realmedia.press/app/ with no linking back or acknowledgement. Which is now pointless and little used.
 
-* I did this project to fund open media 6 years ago http://fund.openworlds.info/home This new project with the same name https://themediafund.org/ (with open taken out) booted up 2 years ago by the same guy I talked to him before/during/after about this.
+*  Building out a funding network - The Open Media Fund I did this project to fund open media 6 years ago http://fund.openworlds.info/home This new project with the same name https://themediafund.org/ (with open taken out) booted up 2 years ago by the same guy I talked to him before/during/after about this.
 
 * This project is running now http://omn.openworlds.info/ i started the idea around 5 years ago and booted up a year ago. Talk to the same guy about it. This exact same project (closed) is now being done by him, the same guy with no linking back https://github.com/Openmedianetwork/Altmedia-history/wiki/Projects
 
