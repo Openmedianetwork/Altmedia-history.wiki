@@ -1,15 +1,15 @@
-### The has been a dark CLOSED cloud following me around the OPENWEB.
+### The has been a dark CLOSED cloud following me around the light OPENWEB.
 
 All my projects are #4opens so you are of course free to take them and run somewhere nice with them, its what they are for. But the is basic decent behaver to take into account of linking and acknowledgement.
 Last few days, Had 2 comments taken down as SPAM on failbook and my github account "Your account has been flagged. Because of that, your profile is hidden from the public." got a feeling this might come from this:
 
 The Facebook post/“SPAM” was taken down replying to a post on the MediaFund Facebook page. 
 
-I had discovered they were working on some new open media tech.
+I had discovered they were working on some new "open" media tech.
 
 “MF. The MediaFund We have some tech in the works so keep an eye out!”
 
-They always do projects closed and silo'ed so put some slightly pointy points to um to address this.
+They always do projects closed and silo'ed so put some slightly pointy points to um to ask um to address this.
 
 “H. Hay if you don't run it through open-process ie. tell people about it, the is a certainty it will be flawed and a possibility it will be useless. Please do not do #blackbox projects any-more.
 
@@ -17,7 +17,7 @@ H. Have a look at the http://hamishcampbell.com/en/4opens how dues your project 
 
 I then found the project on the groups [Medium Page](https://medium.com/@themediafund/secretarys-report-188968d966ef) and it was an exact copy of my current project.
 
-My next few posts was removed as SPAM.  So I send a polite but pointy email saying they were doing an exact copy of a open source project with no linking back or acknowledgement. 
+My next few posts was removed as SPAM.  So I send a polite but pointy email saying they were doing an exact copy of a existing open source project with no linking back or acknowledgement. 
 
 The reply: "This is great development, well done for inspiring a potential advance in media"
 
@@ -29,7 +29,7 @@ He has been trailing my work in alt tech for a long time, he tried to get involv
 
 * We started to do a app for the #OMN (this page runs as a native web app on android) talked to him about it. A bit latter he did a centralized closed/silo version http://realmedia.press/app/ with no linking back or acknowledgement. Which is now pointless and little used.
 
-*  Building out a funding network - The Open Media Fund I did this project to fund open media 6 years ago http://fund.openworlds.info/home This new project with the same name https://themediafund.org/ (with open taken out) booted up 2 years ago by the same guy I talked to him before/during/after about this.
+*  **Building out a funding network - The Open Media Fund** I did this project to fund open media 6 years ago http://fund.openworlds.info/home This new project with the same name https://themediafund.org/ (with open taken out) booted up 2 years ago by the same guy I talked to him before/during/after about this. No acknowledgment. 
 
 * This project is running now http://omn.openworlds.info/ i started the idea around 5 years ago and booted up a year ago. Talk to the same guy about it. This exact same project (closed) is now being done by him, the same guy with no linking back https://github.com/Openmedianetwork/Altmedia-history/wiki/Projects
 
