@@ -39,8 +39,9 @@ A bad outcome but also an opportunity, there was now a (non wages) small core fu
 
 A few years went by with personal projects and small core project happening. The time came a few years ago when the geek distrust in the #dotcons started to go mainstream and even #fashernistas took note. Then a year ago this was also a mainstream media issue. 
 
-It was time for the project to be pushed back in motion hah! Fab let's move. By this time as you could imagine the core crew were tired and broken, the BLOCKING which had become a habit continued with its own inertia. This fast #reboot was both slow and painful, I got the OMN part first step built and tried to roll it out to limited affect. Then came up with the idea of the exhibition as a core part of VOTV in that it would be another path to get the OMN tools built and used to handeal the opendata.  The actual exhibition was a no-brainer self standing external project.
+It was time for the project to be pushed back in motion hah! Fab let's move. By this time as you could imagine the core crew were tired and broken, the BLOCKING which had become a habit continued with its own inertia. This fast #reboot was both slow and painful, I got the OMN part first step built and tried to roll it out to limited affect. Then came up with the idea of the exhibition as complementary of VOTV that would use the same tools as the OMN I've been working on. The actual exhibition was a good self-standing external project.
 
 https://github.com/Openmedianetwork/Altmedia-history/wiki/What-is-the-history-of-the-activist-expo.
 
-This broke the dysfunctional relationship intily https://github.com/Openmedianetwork/Altmedia-history/wiki/Visionontv-split-with-R
+This finally broke the relationship with R
+https://github.com/Openmedianetwork/Altmedia-history/wiki/Visionontv-split-with-R
