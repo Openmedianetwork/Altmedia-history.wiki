@@ -10,36 +10,36 @@ Just before the funding finaly came though I had a conversation R. – H. we hav
 
 3) The second #dotcon boom was brewing and activist and NGO types were flocking to the #fashernista agenda of embracing things like Facebook, Twitter, Youtube etc. And these services had taken on a new generation of people who actually understood how the #openweb works and most importantly now how to close it for corporate profit and social control.
 
-With these 3 points in mind  after the funding came through the project needed to be refocused before being pushed into motion. R blankly refused to address this, refused to do this and pushed the original project into motion with my reluctant consent – with the quorum of “the funders want to see action”.
+With these 3 points in mind after the funding came through the project needed to be refocused before being pushed into motion. R blankly refused to address this, refused to do this and pushed the original project into motion with my reluctant consent – with the quorum of “the funders want to see action”.
 
-This first year we worked hard.
+This first year we worked hard on the original out of date project.
 
 Coming up to the the AGM meeting at the year 1:
 
 1) The viewing figures started to drop, though they were still very large.
 
-2) Non of the core PCF tech worked as advertised and after visiting them in the USA it was clear to me that millions of foundation $$$ were going to be waisted by their NGO funding agendas and with this much of the time and excitement of alt-media withered. 
+2) Non of the core PCF tech worked as advertised and after visiting their HQ in the USA it was clear to me that millions of foundation $$$ were going to be waisted by their NGO funding agendas and with this, much of the time and excitement of alt-media withered. 
 
-3) The #dotcon world was heading to dominance in every area and particular in the campaigning and activism areas were everywhere you could swing a cat a “social media” workshop was being run by #fashernistas people. This in parallel with the #encryptionsts suffocating and stagnating existing alt-media projects such as indymedia degraded/ended the possibility of projects outside the closed #dotcon silos. 
+3) The #dotcon world was heading to dominance in every area and particular in the campaigning and activism areas where everywhere you could swing a cat a “social media” workshop was being run by #fashernistas people. This in parallel with the #encryptionsts suffocating and stagnating existing alt-media projects such as indymedia degraded/ended the possibility of projects outside the closed #dotcon silos. 
 
-For me our core VisiononTV  project could not compete. I told R we have to put the project into standby and explain all this to the funders. It was obvious to me that the #dotcon dominance would last for a few years before the opportunity came round again for a lively alt-media #reboot. We could fund the core project by running “social work” parallel projects till this time then launch the core project with a wide healthy crew at a right/good moment. 
+For me our core VisiononTV  project could not compete. I told R we had to put the project into standby and explain all this to the funders. It was obvious to me that the #dotcon dominance would last for a few years before the opportunity came round again for a lively alt-media #reboot. We could fund the core project by running “social work” parallel projects till this time, then launch the core project with a wide healthy crew at a right/good moment. 
 This right/good moment was about two years ago but more on this later.
 
-This lead to a shouting match disagreement between H. and R. he argued that we should keep spending the core funding (to inshore the second funding round came through). Me that the time for “social change” tech was not now and we should put the core project into standby.
+This lead to a disagreement between H. and R. he argued that we should keep spending the core funding (to make sure the second JRTT funding round came through). My strong expressed view, was that the time for “social change” tech was not now and we should put the core project into standby.
 
-This AGM was a bit of a pantomime. But I got though it by biting my toung. After this I forcefully laid out again the need to put the core project into standby as it clearly had no hope of working and we would just be wasting resources till the time was right and the #dotcon lost there shine. 
+This AGM was a bit of a pantomime. But I got trough by biting my toung. After this I forcefully laid out again the need to put the core project into standby as it clearly had no possibility of working and we would just be wasting resources till the time was right and the #dotcon lost there legitimacy. 
 
-This was the start of R. not addressing issues as a BLOCK. In the face of this I took some time off, I got back to find after working with our “new volunteer” M for a few weeks that R had employed him as a member of VisiononTV using all the remaining share of P wages. There was clearly no process/agreement and a strong negative outcome against this expansion of the project. We see the clear split and open BLOCKING of process from here in. 
+This was the start of R. not addressing issues as a BLOCK. In the face of this I took some time off, I got back to find that after working with our “new volunteer” M for a few weeks, R had employed him as a full member of VisiononTV using all the remaining share of P set-a-side wages. There was clearly no process/agreement and a strong negative outcome against this expansion of the project. We see the clear split and open BLOCKING of process from here onwards. 
 
-There was no way R was going to address any issues so after some bad meetings we reached “agreement” that budget spend would be limited and R could carry on ONLY if he documented his failings as this was the value outside of “social work” by documenting the process. When we #rebooted we would not have to repeat it.
+There was no way R was going to address any issues so after some bad meetings we reached “agreement” that budget spend would be limited and R could carry on ONLY if he documented the results as this was the value outside of “social work” by documenting the process. When we #rebooted we would not have to repeat it.
 
-Over the next few years he repeatedly regained on this and pushed personal/privatised projects through the company, he ignored the limited budget and spent budget that was put aside each time the original limit funding was reached. When it was obvious that the wages part of the project was going to be used up with nothing but social work outcomes I proposed that we stop the project early to put the remaining wages into the restart budget (as the tech fund was these for this) so we would be ready to move fast when the time came. Bad tempered BLOCKING meeting's with no outcome the remaining wages were spent on nothing and poured down the drain at this stage. I stopped my wages as I had proposed to R and M but they did not
+Over the next few years he repeatedly regained on this and pushed personal/privatised projects through the company. When it was obvious that the wages part of the project was going to be used up with nothing but social work outcomes I proposed that we stop the project early, to put the remaining wages into the set-a-side restart budget (as the tech fund was for this) so we would be ready to move fast when the time came. Bad tempered BLOCKING meeting's with no outcome the remaining wages were spent on nothing and poured down the drain at this stage. I stopped my wages as I had proposed to R and M, but they did not
 
-A bad outcome but also an opportunity, there was now a (non wages) core funding left to keep the servers/domains running as well as a small income from youtube advertising. It was finally time to put the project in sustainable standby. 
+A bad outcome but also an opportunity, there was now a (non wages) small core funding left to keep the servers/domains running, as well as a small income from youtube advertising. It was finally time to put the project in sustainable standby. 
 
-A few years went by with personal projects and small core project happening. The time came a few years ago when the geek trust in the #dotcons started to go mainstream and even #fashernistas took note. Then a year ago this was a also a mainstream media issue. 
+A few years went by with personal projects and small core project happening. The time came a few years ago when the geek distrust in the #dotcons started to go mainstream and even #fashernistas took note. Then a year ago this was also a mainstream media issue. 
 
-It was time for the project to be pushed back in motion hah! Fab let's move. By this time as you could imagine the core crew were tired and a broken, the BLOCKING which had become a habit contained with its own inersher.  This fast #reboot was both slow and painful, I got the OMN part first step built and tried to roll it out to limited affect. Then came up with the idea of the exhibition as a core part of VOTV in that it would be another path to get the OMN tools built and used to handeal the opendata.  The actual exhibition was a no-brainer self standing external project.
+It was time for the project to be pushed back in motion hah! Fab let's move. By this time as you could imagine the core crew were tired and broken, the BLOCKING which had become a habit continued with its own inertia. This fast #reboot was both slow and painful, I got the OMN part first step built and tried to roll it out to limited affect. Then came up with the idea of the exhibition as a core part of VOTV in that it would be another path to get the OMN tools built and used to handeal the opendata.  The actual exhibition was a no-brainer self standing external project.
 
 https://github.com/Openmedianetwork/Altmedia-history/wiki/What-is-the-history-of-the-activist-expo.
 
