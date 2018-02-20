@@ -1,3 +1,19 @@
+Fashernisat
+
+I have been talking about the fashernisatas for the last few years, its an idea/group that I have been struggling to work with my whole time in the alt/grassroots. So what is a #fahernista?
+A group of individuals who value/push there own individual advancement over the needs of the croup and community, generally they do not realise or see that they are doing this. This has the end affect of diluting and killing off possible alternatives and selling “grassroots” to NGO's and corporatist agenda’s. #fashernista takeing over projects in hand with the geek problem's has lead to endless dead-ends in all alt/grassroots tech. Most recently this has manifested in encrypt everything, bitcoin/blockchain ect. this is a dead end.
+
+The #OMN linking project is basic tech that I have been working on for more than 10 years, in past times the has been more interesting tech/social problems in alt/grassroots media to work on so linking has taken a back seat as its basic stuff. At this stage we only have the basics left. Lets take a first step linking alt/grassroots producers, and build tools to push this into a #rebooted open web to start the needed move out of the #dotcon ghetto's. Lets try as hard as we can to avoid #fahernisa take over of this basic #reboot. #fahernista will set-up parallel projects, raise parallel funding, push these into the traditional media and dominate the #dotcon conversation. Non of this inevitable pointless #fahernista noise should distract from the basics, as it will just flash bang and fad into nothing. Keep the basics going, linking, building. In the long term the rest is noise, distraction, for the conspiracy minded its our very own “false flag”.
+
+Hummm... how to spot drift into the #fahernisat agenda?
+
+The is a strong anti-dote in the #4opens
+
+-------------------------------------
+PS. I have a closed group doing EXACTLY what am talking about in the above old post, at this moment. 
+
+This is a draft please do not spread as am not sure what to do about this.
+
 ### The has been a dark CLOSED cloud following me around the light OPENWEB.
 
 All my projects are #4opens so you are of course free to take them and run somewhere nice with them, its what they are for. But the is basic decent behaver to take into account of linking and acknowledgement.
